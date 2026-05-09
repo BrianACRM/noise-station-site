@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brianacrm.github.io/noise-station-site/sitemap.xml
